@@ -1,0 +1,49 @@
+scenario_name: monte-carlo-thermal-stress
+description: Monte Carlo sweep across load, pump efficiency, and exchanger efficiency.
+duration_s: 160
+time_step_s: 1
+random_seed: 23
+loop:
+  nominal_heat_load_kw: 305
+  ambient_temp_c: 25
+  initial_temp_c: 57
+  target_temp_c: 58
+  coolant_mass_kg: 220
+  heat_capacity_j_per_kgk: 4180
+  base_flow_rate_kg_s: 6.0
+  pump_efficiency: 1.0
+  exchanger_efficiency: 0.93
+  heat_transfer_coeff_kw_per_c_kg_s: 1.08
+  ambient_coupling: 0.0015
+  control_gain: 0.055
+  max_control_signal: 1.2
+  response_delay_s: 5
+sensors:
+  secondary_bias_c: 0.5
+thresholds:
+  temperature_warning_c: 68
+  temperature_critical_c: 75
+  low_flow_warning_kg_s: 4.0
+  sensor_discrepancy_c: 5.0
+  recovery_band_c: 3.0
+  stable_window_s: 20
+  stable_gradient_c_per_s: 0.025
+faults:
+  - type: heat_spike
+    start_time_s: 55
+    duration_s: 25
+    severity: 0.35
+batch:
+  mode: monte_carlo
+  runs: 6
+  parameters:
+    - path: loop.nominal_heat_load_kw
+      min_value: 290
+      max_value: 340
+    - path: loop.pump_efficiency
+      min_value: 0.82
+      max_value: 1.0
+    - path: loop.exchanger_efficiency
+      min_value: 0.78
+      max_value: 0.96
+

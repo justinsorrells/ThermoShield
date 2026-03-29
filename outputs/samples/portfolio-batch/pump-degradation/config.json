@@ -1,0 +1,55 @@
+{
+  "batch": null,
+  "description": "Cooling loop degradation with a pump efficiency drop and exchanger derating.",
+  "duration_s": 180.0,
+  "faults": [
+    {
+      "duration_s": 80.0,
+      "parameters": {},
+      "severity": 0.35,
+      "start_time_s": 40.0,
+      "type": "pump_degradation"
+    },
+    {
+      "duration_s": 70.0,
+      "parameters": {},
+      "severity": 0.25,
+      "start_time_s": 50.0,
+      "type": "cooling_efficiency_degradation"
+    }
+  ],
+  "loop": {
+    "ambient_coupling": 0.0015,
+    "ambient_temp_c": 25.0,
+    "base_flow_rate_kg_s": 6.0,
+    "control_gain": 0.055,
+    "coolant_mass_kg": 220.0,
+    "exchanger_efficiency": 0.93,
+    "heat_capacity_j_per_kgk": 4180.0,
+    "heat_transfer_coeff_kw_per_c_kg_s": 1.08,
+    "initial_temp_c": 57.0,
+    "max_control_signal": 1.2,
+    "nominal_heat_load_kw": 305.0,
+    "pump_efficiency": 1.0,
+    "response_delay_s": 5.0,
+    "target_temp_c": 58.0
+  },
+  "random_seed": 13,
+  "scenario_name": "pump-degradation",
+  "sensors": {
+    "flow_noise_std_pct": 0.0,
+    "primary_noise_std_c": 0.0,
+    "secondary_bias_c": 0.5,
+    "secondary_noise_std_c": 0.0
+  },
+  "thresholds": {
+    "low_flow_warning_kg_s": 4.2,
+    "recovery_band_c": 3.0,
+    "sensor_discrepancy_c": 5.0,
+    "stable_gradient_c_per_s": 0.025,
+    "stable_window_s": 20.0,
+    "temperature_critical_c": 75.0,
+    "temperature_warning_c": 68.0
+  },
+  "time_step_s": 1.0
+}

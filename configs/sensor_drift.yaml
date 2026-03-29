@@ -1,0 +1,38 @@
+scenario_name: sensor-drift
+description: Monitoring-focused scenario with persistent sensor drift and otherwise nominal cooling.
+duration_s: 180
+time_step_s: 1
+random_seed: 17
+loop:
+  nominal_heat_load_kw: 300
+  ambient_temp_c: 25
+  initial_temp_c: 57
+  target_temp_c: 58
+  coolant_mass_kg: 220
+  heat_capacity_j_per_kgk: 4180
+  base_flow_rate_kg_s: 6.1
+  pump_efficiency: 1.0
+  exchanger_efficiency: 0.93
+  heat_transfer_coeff_kw_per_c_kg_s: 1.08
+  ambient_coupling: 0.0015
+  control_gain: 0.055
+  max_control_signal: 1.2
+  response_delay_s: 5
+sensors:
+  secondary_bias_c: 0.5
+thresholds:
+  temperature_warning_c: 68
+  temperature_critical_c: 75
+  low_flow_warning_kg_s: 4.0
+  sensor_discrepancy_c: 4.0
+  recovery_band_c: 3.0
+  stable_window_s: 20
+  stable_gradient_c_per_s: 0.025
+faults:
+  - type: sensor_drift
+    start_time_s: 35
+    duration_s: 90
+    severity: 5.5
+    parameters:
+      sensor: secondary
+

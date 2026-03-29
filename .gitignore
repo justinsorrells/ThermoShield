@@ -1,0 +1,14 @@
+.pytest_cache/
+__pycache__/
+.coverage
+.DS_Store
+.venv/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+outputs/*
+!outputs/.gitkeep
+!outputs/samples/
+!outputs/samples/**
