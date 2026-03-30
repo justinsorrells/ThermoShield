@@ -1,0 +1,10 @@
+[
+  {
+    "kind": "fault_activated",
+    "limit": null,
+    "message": "Fault active: heat_spike",
+    "severity": "info",
+    "time_s": 55.0,
+    "value": null
+  }
+]

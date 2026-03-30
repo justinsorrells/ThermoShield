@@ -1,0 +1,25 @@
+{
+  "artifact_type": "run_manifest",
+  "batch_root": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "config_sha256": "da167dcf862f501c047d57dfdf39f9e242ddea45336bd0aafb14841a8c819d47",
+  "created_at_utc": "2026-03-30T04:52:18.104823+00:00",
+  "description": "Cooling loop degradation with a pump efficiency drop and exchanger derating.",
+  "duration_s": 180.0,
+  "fault_count": 2,
+  "fault_types": [
+    "cooling_efficiency_degradation",
+    "pump_degradation"
+  ],
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "python_version": "3.14.3",
+  "random_seed": 13,
+  "resolved_config_snapshot": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/pump-degradation/config.json",
+  "run_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/pump-degradation",
+  "scenario_name": "pump-degradation",
+  "schema_version": 1,
+  "source_config": "/Users/justinsorrells/Radiant/configs/pump_degradation.yaml",
+  "thermoshield_version": "0.1.0",
+  "time_step_s": 1.0,
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

@@ -1,0 +1,15 @@
+{
+  "artifact_type": "comparison_manifest",
+  "baseline_scenario": "baseline",
+  "command": "python -m thermoshield.cli compare --input outputs/samples/portfolio-batch-v2",
+  "compared_run_count": 10,
+  "comparison_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/comparison",
+  "created_at_utc": "2026-03-30T04:52:22.443296+00:00",
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "input_batch_dir": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "python_version": "3.14.3",
+  "schema_version": 1,
+  "thermoshield_version": "0.1.0",
+  "working_directory": "/Users/justinsorrells/Radiant",
+  "worst_case_scenario": "monte-carlo-thermal-stress__run-001__nominal-heat-load-kw-324.697__pump-efficiency-0.935__exchanger-efficiency-0.803"
+}

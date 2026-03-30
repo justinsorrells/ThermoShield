@@ -2,6 +2,7 @@ import pandas as pd
 
 from thermoshield.analysis.comparison import compare_summaries
 from thermoshield.analysis.metrics import compute_run_summary
+from thermoshield.analysis.regression import run_regression_check
 from thermoshield.config.models import SimulationConfig
 from thermoshield.simulation.engine import SimulationEngine
 
@@ -48,5 +49,12 @@ def test_compare_summaries_identifies_worst_case() -> None:
     )
     comparison, aggregate = compare_summaries(dataframe)
     assert aggregate["worst_case"]["scenario_name"] == "degraded"
-    assert comparison.iloc[0]["peak_temp_c"] >= comparison.iloc[1]["peak_temp_c"]
+    assert comparison.iloc[0]["scenario_name"] == "degraded"
+    assert "risk_score" in comparison.columns
+    assert aggregate["largest_peak_delta_c"] >= 0
 
+
+def test_regression_baseline_passes_for_known_scenarios() -> None:
+    results_df, aggregate = run_regression_check("configs/regression_baselines.json")
+    assert not results_df.empty
+    assert aggregate["all_passed"] is True

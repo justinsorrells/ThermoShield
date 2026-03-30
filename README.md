@@ -8,8 +8,9 @@ The physics are intentionally simplified. ThermoShield is not reactor software, 
 
 - Simulates a configurable thermal control loop under nominal and degraded operating conditions.
 - Supports YAML-driven scenarios, batch execution, and Monte Carlo-style parameter variation.
-- Produces engineering-style outputs: threshold violations, event logs, comparison summaries, plots, and markdown reports.
+- Produces engineering-style outputs: threshold violations, event logs, manifests, comparison summaries, plots, and markdown reports.
 - Uses modular Python package design, typed config models, CLI tooling, and tests.
+- Tracks run provenance and supports regression checking for key reference scenarios.
 
 ## Architecture
 
@@ -30,6 +31,8 @@ outputs/        Generated run and comparison artifacts
 - `FaultStrategy` pattern in `thermoshield/simulation/faults.py` keeps fault behavior modular and easy to extend.
 - Observer-style monitors in `thermoshield/simulation/monitors.py` decouple simulation stepping from threshold logic.
 - Saved artifacts allow `compare` and `report` commands to operate on persisted outputs instead of requiring reruns.
+- Provenance manifests capture config hashes, seeds, CLI invocation, timestamps, and available git metadata for reproducibility.
+- Regression baselines provide a repeatable way to detect simulation drift in key scenarios.
 
 ## Setup
 
@@ -65,6 +68,12 @@ Refresh a report from a saved run:
 python -m thermoshield.cli report --input outputs/baseline
 ```
 
+Run the built-in regression validation:
+
+```bash
+python -m thermoshield.cli check-regression --baseline-file configs/regression_baselines.json
+```
+
 ## Output artifacts
 
 Each run writes:
@@ -72,6 +81,7 @@ Each run writes:
 - `timeseries.csv`
 - `events.json`
 - `summary.json`
+- `manifest.json`
 - `report.md`
 - `plots/temperature_profile.png`
 - `plots/flow_profile.png`
@@ -82,6 +92,20 @@ Batch comparison writes:
 - `comparison.json`
 - `comparison.md`
 - `comparison.png`
+- `comparison_distribution.png`
+- `comparison_deltas.png`
+- `manifest.json`
+
+Batch roots also include:
+
+- `batch_manifest.json`
+
+Regression validation writes:
+
+- `regression_results.csv`
+- `regression_results.json`
+- `regression_report.md`
+- `manifest.json`
 
 Sample artifacts generated from the included scenarios are checked in under `outputs/samples/`.
 
@@ -96,10 +120,10 @@ pytest
 - Compare baseline operation against pump degradation and heat-spike scenarios.
 - Use `sensor_drift.yaml` to demonstrate monitoring and discrepancy detection.
 - Use `monte_carlo.yaml` to generate a small stress-test batch and rank worst-case cases.
+- Use `check-regression` to verify that the reference scenarios still match expected summary behavior.
 
 ## Future improvements
 
 - Add more detailed controller models and actuator saturation behavior.
-- Add regression-baseline testing for summary metrics.
 - Support richer parameter sweeps and sensitivity analysis exports.
 - Add optional C++ or Rust-backed kernels for higher-performance batch execution.

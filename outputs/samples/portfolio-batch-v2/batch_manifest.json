@@ -1,0 +1,49 @@
+{
+  "artifact_type": "batch_manifest",
+  "batch_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "created_at_utc": "2026-03-30T04:52:18.315037+00:00",
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "input_config_dir": "/Users/justinsorrells/Radiant/configs",
+  "python_version": "3.14.3",
+  "run_count": 10,
+  "run_directories": [
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/baseline",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/heat-spike",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-001-nominal-heat-load-kw-324-697-pump-efficiency-0-935-exchanger-efficiency-0-803",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-002-nominal-heat-load-kw-295-685-pump-efficiency-0-938-exchanger-efficiency-0-934",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-003-nominal-heat-load-kw-300-089-pump-efficiency-0-859-exchanger-efficiency-0-909",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-004-nominal-heat-load-kw-313-535-pump-efficiency-0-895-exchanger-efficiency-0-843",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-005-nominal-heat-load-kw-293-193-pump-efficiency-0-902-exchanger-efficiency-0-834",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-006-nominal-heat-load-kw-309-454-pump-efficiency-0-917-exchanger-efficiency-0-903",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/pump-degradation",
+    "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/sensor-drift"
+  ],
+  "scenario_names": [
+    "baseline",
+    "heat-spike",
+    "monte-carlo-thermal-stress__run-001__nominal-heat-load-kw-324.697__pump-efficiency-0.935__exchanger-efficiency-0.803",
+    "monte-carlo-thermal-stress__run-002__nominal-heat-load-kw-295.685__pump-efficiency-0.938__exchanger-efficiency-0.934",
+    "monte-carlo-thermal-stress__run-003__nominal-heat-load-kw-300.089__pump-efficiency-0.859__exchanger-efficiency-0.909",
+    "monte-carlo-thermal-stress__run-004__nominal-heat-load-kw-313.535__pump-efficiency-0.895__exchanger-efficiency-0.843",
+    "monte-carlo-thermal-stress__run-005__nominal-heat-load-kw-293.193__pump-efficiency-0.902__exchanger-efficiency-0.834",
+    "monte-carlo-thermal-stress__run-006__nominal-heat-load-kw-309.454__pump-efficiency-0.917__exchanger-efficiency-0.903",
+    "pump-degradation",
+    "sensor-drift"
+  ],
+  "schema_version": 1,
+  "source_configs": [
+    "/Users/justinsorrells/Radiant/configs/baseline.yaml",
+    "/Users/justinsorrells/Radiant/configs/heat_spike.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+    "/Users/justinsorrells/Radiant/configs/pump_degradation.yaml",
+    "/Users/justinsorrells/Radiant/configs/sensor_drift.yaml"
+  ],
+  "thermoshield_version": "0.1.0",
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

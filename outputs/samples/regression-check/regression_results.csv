@@ -1,0 +1,5 @@
+scenario_name,config,status,metrics_checked,failed_metric_count,failed_metrics,max_abs_delta,peak_temp_c,min_flow_rate_kg_s,warning_events,critical_events
+baseline,/Users/justinsorrells/Radiant/configs/baseline.yaml,pass,6,0,,0.0,60.429643138625515,6.2,0,0
+heat-spike,/Users/justinsorrells/Radiant/configs/heat_spike.yaml,pass,6,0,,0.0,65.38517123432764,6.2,0,0
+pump-degradation,/Users/justinsorrells/Radiant/configs/pump_degradation.yaml,pass,6,0,,0.0,64.98415155588559,5.272285025333257,0,0
+sensor-drift,/Users/justinsorrells/Radiant/configs/sensor_drift.yaml,pass,7,0,,0.0,60.62364728597196,6.1,1,0

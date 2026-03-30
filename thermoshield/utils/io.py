@@ -66,9 +66,13 @@ def collect_run_dirs(root: str | Path) -> list[Path]:
 def sanitize_for_json(payload: Any) -> Any:
     """Convert NaN and inf values into JSON-safe nulls recursively."""
 
+    if isinstance(payload, Path):
+        return str(payload)
     if isinstance(payload, dict):
         return {key: sanitize_for_json(value) for key, value in payload.items()}
     if isinstance(payload, list):
+        return [sanitize_for_json(value) for value in payload]
+    if isinstance(payload, tuple):
         return [sanitize_for_json(value) for value in payload]
     if isinstance(payload, float) and (math.isnan(payload) or math.isinf(payload)):
         return None

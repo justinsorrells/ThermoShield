@@ -1,0 +1,22 @@
+{
+  "artifact_type": "run_manifest",
+  "batch_root": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "config_sha256": "fb9172de5d3bea291c07c098153ba642c920539a74f0159e0656ebcd93f59cfb",
+  "created_at_utc": "2026-03-30T04:52:17.190147+00:00",
+  "description": "Nominal thermal loop operation with stable cooling response.",
+  "duration_s": 180.0,
+  "fault_count": 0,
+  "fault_types": [],
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "python_version": "3.14.3",
+  "random_seed": 11,
+  "resolved_config_snapshot": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/baseline/config.json",
+  "run_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/baseline",
+  "scenario_name": "baseline",
+  "schema_version": 1,
+  "source_config": "/Users/justinsorrells/Radiant/configs/baseline.yaml",
+  "thermoshield_version": "0.1.0",
+  "time_step_s": 1.0,
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "fault_activated",
+    "limit": null,
+    "message": "Fault active: pump_degradation",
+    "severity": "info",
+    "time_s": 40.0,
+    "value": null
+  },
+  {
+    "kind": "fault_activated",
+    "limit": null,
+    "message": "Fault active: cooling_efficiency_degradation",
+    "severity": "info",
+    "time_s": 50.0,
+    "value": null
+  }
+]

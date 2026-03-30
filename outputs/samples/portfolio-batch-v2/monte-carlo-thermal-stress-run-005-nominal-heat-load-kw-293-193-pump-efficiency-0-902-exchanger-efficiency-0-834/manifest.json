@@ -1,0 +1,24 @@
+{
+  "artifact_type": "run_manifest",
+  "batch_root": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "config_sha256": "1449095b6aa16212d9d16810598f6a4308fa5eed6364292db2e880a1012fa130",
+  "created_at_utc": "2026-03-30T04:52:17.880281+00:00",
+  "description": "Monte Carlo sweep across load, pump efficiency, and exchanger efficiency.",
+  "duration_s": 160.0,
+  "fault_count": 1,
+  "fault_types": [
+    "heat_spike"
+  ],
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "python_version": "3.14.3",
+  "random_seed": 28,
+  "resolved_config_snapshot": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-005-nominal-heat-load-kw-293-193-pump-efficiency-0-902-exchanger-efficiency-0-834/config.json",
+  "run_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/monte-carlo-thermal-stress-run-005-nominal-heat-load-kw-293-193-pump-efficiency-0-902-exchanger-efficiency-0-834",
+  "scenario_name": "monte-carlo-thermal-stress__run-005__nominal-heat-load-kw-293.193__pump-efficiency-0.902__exchanger-efficiency-0.834",
+  "schema_version": 1,
+  "source_config": "/Users/justinsorrells/Radiant/configs/monte_carlo.yaml",
+  "thermoshield_version": "0.1.0",
+  "time_step_s": 1.0,
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

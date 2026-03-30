@@ -1,0 +1,14 @@
+{
+  "artifact_type": "regression_manifest",
+  "baseline_file": "/Users/justinsorrells/Radiant/configs/regression_baselines.json",
+  "command": "python -m thermoshield.cli check-regression --baseline-file configs/regression_baselines.json --output-dir outputs/samples/regression-check",
+  "created_at_utc": "2026-03-30T04:52:12.615660+00:00",
+  "failed_scenarios": 0,
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "output_directory": "/Users/justinsorrells/Radiant/outputs/samples/regression-check",
+  "python_version": "3.14.3",
+  "scenario_count": 4,
+  "schema_version": 1,
+  "thermoshield_version": "0.1.0",
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

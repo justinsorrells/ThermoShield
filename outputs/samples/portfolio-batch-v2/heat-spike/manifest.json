@@ -1,0 +1,25 @@
+{
+  "artifact_type": "run_manifest",
+  "batch_root": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "config_sha256": "48c8f03fa620310c5201ed1b255933c85bca4a9eb888b8fffcfb45f0ee9f0832",
+  "created_at_utc": "2026-03-30T04:52:17.310996+00:00",
+  "description": "Transient heat load increase paired with delayed control response.",
+  "duration_s": 180.0,
+  "fault_count": 2,
+  "fault_types": [
+    "delayed_response",
+    "heat_spike"
+  ],
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "python_version": "3.14.3",
+  "random_seed": 19,
+  "resolved_config_snapshot": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/heat-spike/config.json",
+  "run_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/heat-spike",
+  "scenario_name": "heat-spike",
+  "schema_version": 1,
+  "source_config": "/Users/justinsorrells/Radiant/configs/heat_spike.yaml",
+  "thermoshield_version": "0.1.0",
+  "time_step_s": 1.0,
+  "working_directory": "/Users/justinsorrells/Radiant"
+}

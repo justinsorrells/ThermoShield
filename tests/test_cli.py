@@ -25,4 +25,16 @@ def test_run_scenario_cli_smoke(tmp_path: Path) -> None:
     run_dirs = list(output_dir.iterdir())
     assert run_dirs
     assert (run_dirs[0] / "summary.json").exists()
+    assert (run_dirs[0] / "manifest.json").exists()
 
+
+def test_check_regression_cli_smoke(tmp_path: Path) -> None:
+    baseline_path = Path("configs/regression_baselines.json")
+    output_dir = tmp_path / "regression"
+    result = CliRunner().invoke(
+        app,
+        ["check-regression", "--baseline-file", str(baseline_path), "--output-dir", str(output_dir)],
+    )
+    assert result.exit_code == 0
+    assert (output_dir / "regression_results.json").exists()
+    assert (output_dir / "manifest.json").exists()

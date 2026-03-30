@@ -1,0 +1,27 @@
+{
+  "active_faults": [
+    "delayed_response",
+    "heat_spike"
+  ],
+  "critical_events": 0,
+  "description": "Transient heat load increase paired with delayed control response.",
+  "duration_s": 180.0,
+  "final_temp_c": 61.10114117075104,
+  "info_events": 2,
+  "max_sensor_discrepancy_c": 0.5000000000000071,
+  "mean_flow_rate_kg_s": 7.2630925880558515,
+  "mean_temp_c": 61.44301128839019,
+  "min_flow_rate_kg_s": 6.2,
+  "peak_temp_c": 65.38517123432764,
+  "peak_temp_time_s": 81.0,
+  "recovered": false,
+  "recovery_time_s": null,
+  "safety_margin_c": 9.615,
+  "scenario_name": "heat-spike",
+  "stability_score": 0.51,
+  "time_below_low_flow_s": 0.0,
+  "time_over_critical_s": 0.0,
+  "time_over_warning_s": 0.0,
+  "time_step_s": 1.0,
+  "warning_events": 0
+}

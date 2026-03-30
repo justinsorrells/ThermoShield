@@ -1,0 +1,26 @@
+{
+  "active_faults": [
+    "sensor_drift"
+  ],
+  "critical_events": 0,
+  "description": "Monitoring-focused scenario with persistent sensor drift and otherwise nominal cooling.",
+  "duration_s": 180.0,
+  "final_temp_c": 60.62364728597196,
+  "info_events": 2,
+  "max_sensor_discrepancy_c": 6.0,
+  "mean_flow_rate_kg_s": 6.682820168599173,
+  "mean_temp_c": 59.76257064261789,
+  "min_flow_rate_kg_s": 6.1,
+  "peak_temp_c": 60.62364728597196,
+  "peak_temp_time_s": 180.0,
+  "recovered": true,
+  "recovery_time_s": 126.0,
+  "safety_margin_c": 14.376,
+  "scenario_name": "sensor-drift",
+  "stability_score": 0.933,
+  "time_below_low_flow_s": 0.0,
+  "time_over_critical_s": 0.0,
+  "time_over_warning_s": 0.0,
+  "time_step_s": 1.0,
+  "warning_events": 1
+}

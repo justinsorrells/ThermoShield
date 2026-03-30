@@ -123,3 +123,69 @@ def save_batch_plot(comparison_df: pd.DataFrame, output_path: str | Path) -> Pat
     plt.close(figure)
     return final_path
 
+
+def save_batch_distribution_plot(comparison_df: pd.DataFrame, output_path: str | Path) -> Path:
+    """Create histograms for peak temperature and safety margin."""
+
+    figure, axes = plt.subplots(1, 2, figsize=(11, 4.5))
+    axes[0].hist(comparison_df["peak_temp_c"], bins=min(8, max(3, len(comparison_df))), color="tab:red", alpha=0.8)
+    axes[0].set_title("Peak temperature distribution")
+    axes[0].set_xlabel("Peak temp (C)")
+    axes[0].set_ylabel("Run count")
+    axes[0].grid(alpha=0.3)
+
+    axes[1].hist(
+        comparison_df["safety_margin_c"],
+        bins=min(8, max(3, len(comparison_df))),
+        color="tab:green",
+        alpha=0.8,
+    )
+    axes[1].set_title("Safety margin distribution")
+    axes[1].set_xlabel("Safety margin (C)")
+    axes[1].set_ylabel("Run count")
+    axes[1].grid(alpha=0.3)
+
+    figure.tight_layout()
+    final_path = Path(output_path)
+    ensure_dir(final_path.parent)
+    figure.savefig(final_path)
+    plt.close(figure)
+    return final_path
+
+
+def save_batch_delta_plot(comparison_df: pd.DataFrame, output_path: str | Path) -> Path:
+    """Create a delta-vs-baseline scatter plot for batch comparison."""
+
+    figure, axis = plt.subplots(figsize=(8.5, 6))
+    colors = comparison_df["critical_events"].gt(0).map({True: "tab:red", False: "tab:blue"})
+    sizes = 70 + comparison_df["warning_events"].fillna(0) * 25
+    axis.scatter(
+        comparison_df["delta_peak_temp_c"],
+        comparison_df["delta_min_flow_rate_kg_s"],
+        c=colors,
+        s=sizes,
+        alpha=0.8,
+    )
+    axis.axvline(0.0, color="gray", linestyle="--", linewidth=1.0)
+    axis.axhline(0.0, color="gray", linestyle="--", linewidth=1.0)
+
+    for _, row in comparison_df.head(5).iterrows():
+        axis.annotate(
+            row["scenario_name"],
+            (row["delta_peak_temp_c"], row["delta_min_flow_rate_kg_s"]),
+            fontsize=8,
+            xytext=(4, 4),
+            textcoords="offset points",
+        )
+
+    axis.set_title("Delta vs baseline")
+    axis.set_xlabel("Delta peak temp (C)")
+    axis.set_ylabel("Delta minimum flow (kg/s)")
+    axis.grid(alpha=0.3)
+
+    figure.tight_layout()
+    final_path = Path(output_path)
+    ensure_dir(final_path.parent)
+    figure.savefig(final_path)
+    plt.close(figure)
+    return final_path

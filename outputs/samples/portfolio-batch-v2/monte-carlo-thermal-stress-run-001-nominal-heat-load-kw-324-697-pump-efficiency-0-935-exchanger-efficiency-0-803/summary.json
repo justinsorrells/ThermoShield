@@ -1,0 +1,26 @@
+{
+  "active_faults": [
+    "heat_spike"
+  ],
+  "critical_events": 0,
+  "description": "Monte Carlo sweep across load, pump efficiency, and exchanger efficiency.",
+  "duration_s": 160.0,
+  "final_temp_c": 65.18606870310718,
+  "info_events": 1,
+  "max_sensor_discrepancy_c": 0.5,
+  "mean_flow_rate_kg_s": 7.23410926140442,
+  "mean_temp_c": 63.449128275963375,
+  "min_flow_rate_kg_s": 5.612774878548489,
+  "peak_temp_c": 66.10294263820472,
+  "peak_temp_time_s": 81.0,
+  "recovered": false,
+  "recovery_time_s": null,
+  "safety_margin_c": 8.897,
+  "scenario_name": "monte-carlo-thermal-stress__run-001__nominal-heat-load-kw-324.697__pump-efficiency-0.935__exchanger-efficiency-0.803",
+  "stability_score": 0.781,
+  "time_below_low_flow_s": 0.0,
+  "time_over_critical_s": 0.0,
+  "time_over_warning_s": 0.0,
+  "time_step_s": 1.0,
+  "warning_events": 0
+}

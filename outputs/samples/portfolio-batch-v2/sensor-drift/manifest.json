@@ -1,0 +1,24 @@
+{
+  "artifact_type": "run_manifest",
+  "batch_root": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2",
+  "command": "python -m thermoshield.cli run-batch --config-dir configs --output-dir outputs/samples --batch-name portfolio-batch-v2",
+  "config_sha256": "f88e2d9327ed9f827e585cdf0438dea5bd4fe87de1c743a860f68c407db83cc9",
+  "created_at_utc": "2026-03-30T04:52:18.209959+00:00",
+  "description": "Monitoring-focused scenario with persistent sensor drift and otherwise nominal cooling.",
+  "duration_s": 180.0,
+  "fault_count": 1,
+  "fault_types": [
+    "sensor_drift"
+  ],
+  "git_commit": "cf66211ceab9540de0f46671c411b701cc2ccd37",
+  "python_version": "3.14.3",
+  "random_seed": 17,
+  "resolved_config_snapshot": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/sensor-drift/config.json",
+  "run_directory": "/Users/justinsorrells/Radiant/outputs/samples/portfolio-batch-v2/sensor-drift",
+  "scenario_name": "sensor-drift",
+  "schema_version": 1,
+  "source_config": "/Users/justinsorrells/Radiant/configs/sensor_drift.yaml",
+  "thermoshield_version": "0.1.0",
+  "time_step_s": 1.0,
+  "working_directory": "/Users/justinsorrells/Radiant"
+}
